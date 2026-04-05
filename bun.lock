@@ -5,7 +5,7 @@
     "": {
       "name": "goofcord",
       "dependencies": {
-        "arrpc": "github:Milkshiift/arrpc",
+        "arrpc": "github:wuangg/arrpc",
         "electron-sync-store": "github:Milkshiift/electron-sync-store",
         "picocolors": "1.1.1",
         "preact": "^11.2.0",
@@ -269,7 +269,7 @@
 
     "argparse": ["argparse@2.0.1", "", {}, "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q=="],
 
-    "arrpc": ["arrpc@github:Milkshiift/arrpc#8b2b3fb", { "dependencies": { "picocolors": "^1.1.1", "ws": "^8.19.0" }, "peerDependencies": { "typescript": "^5.9.3" }, "bin": { "arrpc": "src/index.ts" } }, "Milkshiift-arrpc-8b2b3fb", "sha512-MpOrhhCCkKd4M8E72gAiDr80TckotUrKx1cejaVlkYa15RL4XEaZJL0ccAZjd6AjBXIumNVn+yUxVKNYgqiXaQ=="],
+    "arrpc": ["arrpc@github:wuangg/arrpc#687a12f", { "dependencies": { "picocolors": "^1.1.1", "ws": "^8.19.0" }, "peerDependencies": { "typescript": "^5.9.3" }, "bin": { "arrpc": "src/index.ts" } }, "wuangg-arrpc-687a12f"],
 
     "asn1js": ["asn1js@3.1.0", "", { "dependencies": { "pvtsutils": "^1.3.6", "pvutils": "^1.2.0", "tslib": "^2.8.1" } }, "sha512-HWYi1THkOqguCiO+vwj09ZkQFD2kKEsejYHAYCtX0D80WVdoDnvRc9IukXX/jeb0T9NRWJnRtqwdbHltnFjwXA=="],
 
@@ -349,7 +349,7 @@
 
     "electron-publish": ["electron-publish@27.0.0-alpha.15", "", { "dependencies": { "@aws-sdk/credential-provider-ini": "3.973.19", "@aws-sdk/credential-provider-sso": "3.973.18", "@aws-sdk/nested-clients": "3.997.48", "@types/fs-extra": "^9.0.11", "aws4": "^1.13.2", "builder-util": "27.0.0-alpha.15", "builder-util-runtime": "10.0.0-alpha.14", "chalk": "^4.1.2", "form-data": "^4.0.6", "fs-extra": "^11.3.0", "lazy-val": "^1.0.5", "mime": "^2.5.2" } }, "sha512-GMA2ZzjaBzKhtTAoV1A4om5vivp5xXR2D3Dk40i1xqMSMVm9OYEWI+B23eSw/W6/sEHdldKrVkGZdolw4gRafA=="],
 
-    "electron-sync-store": ["electron-sync-store@github:Milkshiift/electron-sync-store#17fb5bc", { "peerDependencies": { "electron": "*", "typescript": "^5" } }, "Milkshiift-electron-sync-store-17fb5bc", "sha512-gtI3NWL+E6DIFYMD8dAlcWeOeAq6fcDSAxDwtGI2FC/sqOICLDf4hVh/NaiyVZm7TrfBEejhjEeJRHw5sm6FAg=="],
+    "electron-sync-store": ["electron-sync-store@github:Milkshiift/electron-sync-store#17fb5bc", { "peerDependencies": { "electron": "*", "typescript": "^5" } }, "Milkshiift-electron-sync-store-17fb5bc"],
 
     "emoji-regex": ["emoji-regex@8.0.0", "", {}, "sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A=="],
 
@@ -391,7 +391,7 @@
 
     "glob": ["glob@14.0.7", "", { "dependencies": { "minimatch": "^11.0.5", "minipass": "^7.1.3", "path-scurry": "^3.0.0" } }, "sha512-ob8P0VbyEjcLG2ycNYmzYhZj65kkcN5b7tt5moGhTq3rkXtuU8MB+i0GIzPtLnSHVF2DkK4M+nQRojDvsOGVJw=="],
 
-    "goofbind": ["goofbind@github:Milkshiift/goofbind#7032370", {}, "Milkshiift-goofbind-7032370", "sha512-6m+Dse1lavudKWQAQRoYOvurx/uud+823Y9Qz6foGFJCmwrrsEwrbT2bf4B97vKKTHIZWGLU0/ZdLUavZAu8ZQ=="],
+    "goofbind": ["goofbind@github:Milkshiift/goofbind#7032370", {}, "Milkshiift-goofbind-7032370"],
 
     "gopd": ["gopd@1.2.0", "", {}, "sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg=="],
 
@@ -473,7 +473,7 @@
 
     "oxlint-tsgolint": ["oxlint-tsgolint@7.0.2009", "", { "optionalDependencies": { "@oxlint-tsgolint/darwin-arm64": "7.0.2009", "@oxlint-tsgolint/darwin-x64": "7.0.2009", "@oxlint-tsgolint/linux-arm64": "7.0.2009", "@oxlint-tsgolint/linux-x64": "7.0.2009", "@oxlint-tsgolint/win32-arm64": "7.0.2009", "@oxlint-tsgolint/win32-x64": "7.0.2009" }, "bin": { "tsgolint": "./bin/tsgolint.js" } }, "sha512-KlIxq6cR8+O71Q9iUyFbkFat98FPfKwXMUIYXl91sdD2Cb4vBCDzviB9Yafk9OyUmYMGpqiDegn+aaGwHYCiog=="],
 
-    "patchcord": ["patchcord@github:Milkshiift/patchcord#cb0d3d4", {}, "Milkshiift-patchcord-cb0d3d4", "sha512-d2hEKeUwfHMG+I99Lw4AhmaO4PiuQ3DR+mTO8IKA1ctsRh547hD3PKASB1Cly/wyTmhO2jPFcgzfZ0s7A2mFgg=="],
+    "patchcord": ["patchcord@github:Milkshiift/patchcord#cb0d3d4", {}, "Milkshiift-patchcord-cb0d3d4"],
 
     "path-key": ["path-key@3.1.1", "", {}, "sha512-ojmeN0qd+y0jszEtoY48r0Peq5dwMEkIlCOu6Q5f41lfkswXuKtYrhgoTpLnyIcHm24Uhqx+5Tqm2InSwLhE6Q=="],
 
