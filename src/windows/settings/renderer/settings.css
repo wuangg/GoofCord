@@ -167,16 +167,16 @@ header {
 ::-webkit-scrollbar {
 	width: var(--scrollbar-width);
 	background: transparent;
+}
 
-	&-thumb {
-		background-color: var(--bg-tertiary);
-		border-radius: var(--scrollbar-width);
-		border: 2px solid var(--bg-body);
+::-webkit-scrollbar-thumb {
+    background-color: var(--bg-tertiary);
+    border-radius: var(--scrollbar-width);
+    border: 2px solid var(--bg-body);
+}
 
-		&:hover {
-			background-color: var(--bg-primary);
-		}
-	}
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--bg-primary);
 }
 
 /* ==================== Layout & Components ==================== */
@@ -510,17 +510,17 @@ input[type="file"] {
 		cursor: pointer;
 		font-family: var(--font-family);
 		margin-right: 10px;
-
-		&:hover {
-			background-color: var(--color-primary-hover);
-			transform: translateY(-1px);
-		}
-
-		&:active {
-			background-color: var(--color-primary-active);
-			transform: scale(0.96);
-		}
 	}
+
+    &::file-selector-button:hover {
+        background-color: var(--color-primary-hover);
+        transform: translateY(-1px);
+    }
+
+    &::file-selector-button:active {
+        background-color: var(--color-primary-active);
+        transform: scale(0.96);
+    }
 
 	&:focus-visible {
 		outline: 2px solid var(--color-primary);
